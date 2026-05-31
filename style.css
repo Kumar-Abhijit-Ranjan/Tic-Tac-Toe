@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+    background-color: rgb(4, 119, 113);
+}
+
+h1 {
+    font-size: 4rem;
+    margin-top: 55px;
+    font-style: oblique;
+}
+
+.container {
+    text-align: center;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    font-size: 8vmin;
+    background-color: #fff;
+    color: black;
+}
+
+#reset-btn {
+    font-size: 1.1rem;
+    padding: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.winner {
+    margin-top: 65px;
+    font-size: 3rem;
+    color: rgb(7, 36, 36);
+    text-shadow: 2px 2px 3px;
+}
